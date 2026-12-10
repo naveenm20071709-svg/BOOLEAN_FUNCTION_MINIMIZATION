@@ -36,6 +36,7 @@ Hardware – PCs, Cyclone II , USB flasher
 /* Program to implement the given logic function and to verify its operations in quartus using Verilog programming. 
 
 Developed by:Naveen M
+
 RegisterNumber:212225230198
 ```
 Emodule exp2_0079 (
