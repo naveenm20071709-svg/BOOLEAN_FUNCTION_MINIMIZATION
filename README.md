@@ -63,14 +63,12 @@ endmodule
 
 **RTL realization**
 
-<img width="1492" height="702" alt="649244710-18ef8c2f-f278-487a-bdf2-128b7ef38d51" src="https://github.com/user-attachments/assets/7b1c4f92-849e-44a9-8cc8-19d5cbfb0d61" />
 
-
-
-
-
-**RTL**
 <img width="1483" height="693" alt="649245341-52d9e972-990c-4c07-9e1c-8fe1c0af9db6" src="https://github.com/user-attachments/assets/8ee0309e-ac35-41c2-a33b-de0357a9efb7" />
+
+
+
+
 
 
 
