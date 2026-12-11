@@ -52,6 +52,15 @@ assign F = (~A & ~B & ~C & ~D) |
 endmodule
 
 ```
+**Truth table**
+
+
+
+
+
+<img width="483" height="292" alt="524694850-23abf19b-7ebe-474a-a27f-02328e48215f" src="https://github.com/user-attachments/assets/ff2acc41-1abb-4ae0-a2f3-b961e56c90e6" />
+
+
 **RTL realization**
 
 <img width="1492" height="702" alt="649244710-18ef8c2f-f278-487a-bdf2-128b7ef38d51" src="https://github.com/user-attachments/assets/7b1c4f92-849e-44a9-8cc8-19d5cbfb0d61" />
